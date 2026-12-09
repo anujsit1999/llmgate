@@ -3,10 +3,10 @@ module github.com/anujsit1999/llmgate
 go 1.26.0
 
 require (
-	github.com/alicebob/miniredis/v2 v2.40.0
-	github.com/anthropics/anthropic-sdk-go/v2 v2.15.0
+	github.com/alicebob/miniredis/v2 v2.41.0
+	github.com/anthropics/anthropic-sdk-go/v2 v2.18.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.1
 	gopkg.in/yaml.v3 v3.0.1
 )
 
